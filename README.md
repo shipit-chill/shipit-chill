@@ -2,13 +2,13 @@
 
 
 <br/>
-<h2 align="center"> Frontend Developer</h2>
+<h2 align="center"> Fullstack Developer</h2>
 <br/>
 
 <div align="center" >
 
   
-![My Skills](https://skills.syvixor.com/api/icons?i=reactjs,typescript,prisma,nextjs,nodejs,javascript,zustand,redux,leetcode,css3,tailwindcss,npm,vite,git,visualstudiocode,figma,authjs,zod,supabase&perline=15&radius=85) 
+![My Skills](https://skills.syvixor.com/api/icons?i=reactjs,typescript,prisma,nextjs,nodejs,expressjs,javascript,zustand,redux,leetcode,css3,tailwindcss,npm,vite,git,visualstudiocode,figma,authjs,zod,supabase&perline=15&radius=85) 
 
 
 
